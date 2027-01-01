@@ -1,24 +1,37 @@
 # Madison Multi-Specialty Clinic
 
-A responsive multi-page clinic website concept with a clean medical visual identity and clear navigation for visitors.
+A responsive, multi-page healthcare website concept designed to present clinic information, medical services, doctors, and visitor contact options through a clear and approachable interface.
+
+## Project highlights
+
+- Dedicated pages for the home, clinic information, doctors, services, products, and contact sections.
+- Consistent navigation across the website.
+- Bootstrap-based responsive layout.
+- Interface styling with custom CSS, icons, and web fonts.
 
 ## Pages
-- `index.html` — homepage
-- `about.html` — clinic information
-- `doctors.html` — doctor directory
-- `services.html` — medical services
-- `products.html` — products section
-- `Contact.html` — contact page
 
-## Built with
-HTML, CSS (embedded styles), Bootstrap 5, JavaScript/jQuery, Font Awesome and Google Fonts.
+| File | Purpose |
+| --- | --- |
+| `index.html` | Home page |
+| `about.html` | Clinic information |
+| `doctors.html` | Doctor directory |
+| `services.html` | Medical services |
+| `products.html` | Products section |
+| `Contact.html` | Contact page |
+
+## Tech stack
+
+HTML5 · CSS3 · Bootstrap 5 · JavaScript · jQuery · Font Awesome
 
 ## Run locally
-Open `index.html` in a browser. The project uses CDN-hosted libraries and fonts, so an internet connection is needed for those assets.
+
+Clone or download this repository, then open `index.html` in a modern browser. CDN-hosted libraries, fonts, and other remote assets require an internet connection.
 
 ## Live demo
-[Madison Clinic](https://madison-clinic.vercel.app/index.html#)
 
----
+[View Madison Clinic](https://madison-clinic.vercel.app/index.html#)
 
-Designed and developed by Muhammad Moiz.
+## Credits
+
+Designed and developed by **Muhammad Moiz**.
